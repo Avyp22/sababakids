@@ -1,9 +1,9 @@
 {
- "at": "2026-12-26T03:13:30.107034+02:00",
+ "at": "2026-12-26T12:01:27.073355+02:00",
  "sources": {
   "haifa": {
-   "ok": true,
-   "count": 65
+   "ok": false,
+   "error": "HTTPStatusError: Client error '482 unknown' for url 'https://www.haifa.muni.il/culture/city-events/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/482"
   },
   "holon": {
    "ok": false,
