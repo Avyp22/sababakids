@@ -1,6 +1,6 @@
 {
  "source": "haifa",
- "generated_at": "2027-01-01T08:56:09.967509+02:00",
+ "generated_at": "2027-01-02T01:38:54.244992+02:00",
  "events": [
   {
    "id": "haifa-1459884-2027-01-05-20:00",
@@ -501,30 +501,6 @@
    "family": true,
    "description": "בית אבא חושי",
    "ticket_url": "https://www.haifa.muni.il/event/%d7%94%d7%90%d7%99-%d7%94%d7%a0%d7%a2%d7%9c%d7%9d-%d7%a1%d7%a8%d7%98-%d7%9e%d7%93%d7%95%d7%91%d7%91-%d7%9c%d7%a2%d7%91%d7%a8%d7%99%d7%aa/",
-   "ics_url": null,
-   "source": "Haifa Municipality",
-   "rtl": true,
-   "approx": true
-  },
-  {
-   "id": "haifa-1188279-2027-01-01-21:30",
-   "name": "הצגה: זוגיות AI",
-   "category": "show",
-   "venue": "תיאטרון הצפון",
-   "city": "חיפה",
-   "address": "תיאטרון הצפון",
-   "lat": 32.794,
-   "lng": 34.9896,
-   "image": "https://www.haifa.muni.il/wp-content/uploads/2026/01/צילום-פיני-סילוק-זוגיות-AI-361x227.jpg",
-   "time": "21:30",
-   "date": "2027-01-01",
-   "end_date": null,
-   "price": null,
-   "price_text": null,
-   "ages": [],
-   "family": false,
-   "description": "תיאטרון הצפון",
-   "ticket_url": "https://www.haifa.muni.il/event/%d7%94%d7%a6%d7%92%d7%94-%d7%96%d7%95%d7%92%d7%99%d7%95%d7%aa-ai/",
    "ics_url": null,
    "source": "Haifa Municipality",
    "rtl": true,
